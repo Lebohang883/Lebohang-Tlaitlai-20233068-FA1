@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="SectionA_Q1_StudentResults/SectionA_Q1_StudentResults.csproj" Id="0eb9932e-f378-449c-9162-51fd7c3303fe" />
+  <Project Path="SectionA_Q2_ATMSystem/SectionA_Q2_ATMSystem.csproj" Id="3f108bb6-f45b-4fa4-9bcb-48a9ac3ef305" />
+  <Project Path="SectionA_Q2_HomeAffairsDigitalIdentityProcessor/SectionA_Q2_HomeAffairsDigitalIdentityProcessor.csproj" Id="79039dce-45fc-454c-bd2c-12731788058d" />
+  <Project Path="SectionA_Q3_ProgrammingLanguages/SectionA_Q3_ProgrammingLanguages.csproj" Id="64e2bfc2-2106-46a9-9377-8faa3e6e6b05" />
+  <Project Path="SectionB_Q1_EmfuleniMunicipality/SectionB_Q1_EmfuleniMunicipality.csproj" Id="6d09beb4-4737-401f-9bec-28be362cf11b" />
+</Solution>

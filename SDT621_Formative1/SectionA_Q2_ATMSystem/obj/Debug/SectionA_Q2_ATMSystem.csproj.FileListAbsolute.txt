@@ -1,0 +1,7 @@
+C:\Users\7510\Downloads\Lebohang Tlaitlai 20233068 FA1\SDT621_Formative1\SectionA_Q2_ATMSystem\bin\Debug\SectionA_Q2_ATMSystem.exe.config
+C:\Users\7510\Downloads\Lebohang Tlaitlai 20233068 FA1\SDT621_Formative1\SectionA_Q2_ATMSystem\bin\Debug\SectionA_Q2_ATMSystem.exe
+C:\Users\7510\Downloads\Lebohang Tlaitlai 20233068 FA1\SDT621_Formative1\SectionA_Q2_ATMSystem\bin\Debug\SectionA_Q2_ATMSystem.pdb
+C:\Users\7510\Downloads\Lebohang Tlaitlai 20233068 FA1\SDT621_Formative1\SectionA_Q2_ATMSystem\obj\Debug\SectionA_Q2_ATMSystem.csproj.AssemblyReference.cache
+C:\Users\7510\Downloads\Lebohang Tlaitlai 20233068 FA1\SDT621_Formative1\SectionA_Q2_ATMSystem\obj\Debug\SectionA_Q2_ATMSystem.csproj.CoreCompileInputs.cache
+C:\Users\7510\Downloads\Lebohang Tlaitlai 20233068 FA1\SDT621_Formative1\SectionA_Q2_ATMSystem\obj\Debug\SectionA_Q2_ATMSystem.exe
+C:\Users\7510\Downloads\Lebohang Tlaitlai 20233068 FA1\SDT621_Formative1\SectionA_Q2_ATMSystem\obj\Debug\SectionA_Q2_ATMSystem.pdb
